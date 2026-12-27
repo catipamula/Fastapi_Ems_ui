@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" rx="64" fill="#C8284B"/>
+  <circle cx="102" cy="26" r="34" fill="#F6B8A8" opacity="0.22"/>
+  <circle cx="24" cy="112" r="28" fill="#F6B8A8" opacity="0.16"/>
+  <circle cx="64" cy="64" r="54" fill="none" stroke="#F6B8A8" stroke-width="2" opacity="0.38"/>
+  <text x="64" y="75" text-anchor="middle" font-family="Plus Jakarta Sans, DM Sans, Arial, sans-serif" font-size="40" font-weight="700" fill="#FFFFFF" letter-spacing="1">MZ</text>
+</svg>
